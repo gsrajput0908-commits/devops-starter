@@ -4,7 +4,7 @@ from calculator import add
 
 class TestAdd(unittest.TestCase):
     def test_two_plus_two(self):
-        self.assertEqual(add(2, 2), 0)
+        self.assertEqual(add(2, 2), 4)
 
     def test_minus_one_plus_one(self):
         self.assertEqual(add(-1, 1), -2)
